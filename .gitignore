@@ -1,0 +1,11 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+*.iml
+.idea/
+.DS_Store
+# Записи для эмулятора содержат только точки, но в репозиторий кладём вручную
+recordings/*.local.json
